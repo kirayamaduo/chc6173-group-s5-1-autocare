@@ -1,0 +1,179 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="Task3A_202318020418_Class" name="Appointment Booking Client class model">
+    <mxGraphModel grid="0" page="1" pageWidth="2154" pageHeight="1287" pageScale="1" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;strokeWidth=3.24;fillColor=#FFFFFF;" parent="1" id="AppointmentBookingManager" vertex="1">
+          <mxGeometry x="12" y="339.75" width="930" height="538.5" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=36;fontStyle=1;" parent="AppointmentBookingManager" id="v1" vertex="1" value="AppointmentBookingManager">
+          <mxGeometry x="205.15781" y="14.88" width="519.68438" height="39.24" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.58;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;" parent="AppointmentBookingManager" id="v2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="69" as="sourcePoint"/>
+            <mxPoint x="930" y="69" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.58;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;" parent="AppointmentBookingManager" id="v3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="253.08" as="sourcePoint"/>
+            <mxPoint x="930" y="253.08" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v4" vertex="1" value="− ownerId : String">
+          <mxGeometry x="15.15" y="84.15" width="265.25273" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v5" vertex="1" value="− code : String">
+          <mxGeometry x="15.15" y="123.42" width="219.41045" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v6" vertex="1" value="− draft : BookingDraft">
+          <mxGeometry x="15.15" y="162.69" width="318.44268" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v7" vertex="1" value="− confirmed : ConfirmedBooking [0..1]">
+          <mxGeometry x="15.15" y="201.96" width="560.56084" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v8" vertex="1" value="+ openBooking() : String">
+          <mxGeometry x="15.15" y="266.73" width="362.49639" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v9" vertex="1" value="+ searchSlots(day: Date, service: String) : Search">
+          <mxGeometry x="15.15" y="313.2" width="729.25078" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v10" vertex="1" value="+ submitChoice(slotId: String, notes: String,">
+          <mxGeometry x="15.15" y="359.67" width="641.24004" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v11" vertex="1" value="confirm: Boolean) : Reservation">
+          <mxGeometry x="15.15" y="398.94" width="467.90947" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v12" vertex="1" value="+ getActiveBookingContext(ownerId: String,">
+          <mxGeometry x="15.15" y="445.41" width="644.96221" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="AppointmentBookingManager" id="v13" vertex="1" value="bookingId: String) : Context">
+          <mxGeometry x="15.15" y="484.68" width="405.5833" height="35.97" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;strokeWidth=3.24;fillColor=#FFFFFF;" parent="1" id="BookingDraft" vertex="1">
+          <mxGeometry x="1176" y="69.876" width="960" height="454.248" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=36;fontStyle=1;" parent="BookingDraft" id="v14" vertex="1" value="BookingDraft">
+          <mxGeometry x="363.15586" y="14.88" width="233.68828" height="39.24" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.58;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;" parent="BookingDraft" id="v15" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="69" as="sourcePoint"/>
+            <mxPoint x="960" y="69" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.58;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;" parent="BookingDraft" id="v16" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="250.224" as="sourcePoint"/>
+            <mxPoint x="960" y="250.224" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v17" vertex="1" value="− vehicleId : String [0..1]">
+          <mxGeometry x="15.15" y="84.12" width="354.18984" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v18" vertex="1" value="− day : Date [0..1]">
+          <mxGeometry x="15.15" y="122.676" width="262.35293" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v19" vertex="1" value="− service : String [0..1]">
+          <mxGeometry x="15.15" y="161.232" width="328.94063" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v20" vertex="1" value="− options : List&lt;Slot&gt;">
+          <mxGeometry x="15.15" y="199.788" width="309.19688" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v21" vertex="1" value="+ selectVehicle(vehicleId: String) : Void">
+          <mxGeometry x="15.15" y="263.844" width="568.47598" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v22" vertex="1" value="+ setCriteria(day: Date, service: String, today: Date) : Boolean">
+          <mxGeometry x="15.15" y="309.6" width="894.40605" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v23" vertex="1" value="+ replaceOptions(slots: List&lt;Slot&gt;) : Void">
+          <mxGeometry x="15.15" y="355.356" width="593.69355" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="BookingDraft" id="v24" vertex="1" value="+ getSelection(slotId: String) : Selection [0..1]">
+          <mxGeometry x="15.15" y="401.112" width="654.9498" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;strokeWidth=3.24;fillColor=#FFFFFF;" parent="1" id="ConfirmedBooking" vertex="1">
+          <mxGeometry x="1176" y="647.964" width="960" height="594.072" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=36;fontStyle=1;" parent="ConfirmedBooking" id="v25" vertex="1" value="ConfirmedBooking">
+          <mxGeometry x="315.15879" y="14.88" width="329.68242" height="39.24" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.58;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;" parent="ConfirmedBooking" id="v26" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="69" as="sourcePoint"/>
+            <mxPoint x="960" y="69" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.58;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;" parent="ConfirmedBooking" id="v27" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="404.448" as="sourcePoint"/>
+            <mxPoint x="960" y="404.448" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v28" vertex="1" value="− ownerId : String">
+          <mxGeometry x="15.15" y="84.12" width="260.53359" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v29" vertex="1" value="− vehicleId : String">
+          <mxGeometry x="15.15" y="122.676" width="273.14238" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v30" vertex="1" value="− bookingId : String">
+          <mxGeometry x="15.15" y="161.232" width="285.78281" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v31" vertex="1" value="− confirmationCode : String">
+          <mxGeometry x="15.15" y="199.788" width="399.19863" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v32" vertex="1" value="− slotId : String">
+          <mxGeometry x="15.15" y="238.344" width="222.70723" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v33" vertex="1" value="− day : Date">
+          <mxGeometry x="15.15" y="276.9" width="181.30547" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v34" vertex="1" value="− service : String">
+          <mxGeometry x="15.15" y="315.456" width="247.89316" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v35" vertex="1" value="− notes : String">
+          <mxGeometry x="15.15" y="354.012" width="224.52656" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v36" vertex="1" value="+ ConfirmedBooking(ownerId: String, vehicleId: String,">
+          <mxGeometry x="15.15" y="418.068" width="786.38496" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v37" vertex="1" value="bookingId: String, confirmationCode: String, slotId: String,">
+          <mxGeometry x="15.15" y="456.624" width="830.52363" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v38" vertex="1" value="day: Date, service: String, notes: String)">
+          <mxGeometry x="15.15" y="495.18" width="578.34785" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=32.4;fontStyle=0;" parent="ConfirmedBooking" id="v39" vertex="1" value="+ contextFor(ownerId: String, bookingId: String) : Context">
+          <mxGeometry x="15.15" y="540.936" width="825.99902" height="35.316" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=3.18;startArrow=diamond;startFill=1;startSize=18.27;endArrow=none;endFill=0;endSize=18.27;exitX=1;exitY=0.27159;exitPerimeter=0;entryX=0;entryY=0.91607;entryPerimeter=0;" parent="1" id="v40" edge="1" source="AppointmentBookingManager" target="BookingDraft">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.8;fontStyle=0;" parent="1" id="v41" vertex="1" value="1">
+          <mxGeometry x="957.15" y="495.669" width="23.38564" height="34.662" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.8;fontStyle=0;" parent="1" id="v42" vertex="1" value="1">
+          <mxGeometry x="1137.46436" y="495.669" width="23.38564" height="34.662" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.5;fontStyle=0;" parent="1" id="v43" vertex="1" value="edits">
+          <mxGeometry x="1022.8812" y="438.8325" width="72.2376" height="34.335" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=3.18;startArrow=diamond;startFill=1;startSize=18.27;endArrow=none;endFill=0;endSize=18.27;exitX=1;exitY=0.8454;exitPerimeter=0;entryX=0;entryY=0.24751;entryPerimeter=0;" parent="1" id="v44" edge="1" source="AppointmentBookingManager" target="ConfirmedBooking">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.8;fontStyle=0;" parent="1" id="v45" vertex="1" value="1">
+          <mxGeometry x="957.15" y="804.669" width="23.38564" height="34.662" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.8;fontStyle=0;" parent="1" id="v46" vertex="1" value="0..1">
+          <mxGeometry x="1102.10859" y="804.669" width="58.74141" height="34.662" as="geometry"/>
+        </mxCell>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.5;fontStyle=0;" parent="1" id="v47" vertex="1" value="retains">
+          <mxGeometry x="1008.87693" y="747.8325" width="100.24614" height="34.335" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
