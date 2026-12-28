@@ -23,11 +23,11 @@
             <mxPoint x="936" y="331.62" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="WorkLogController" id="v4" vertex="1" value="− mechanicId : String">
-          <mxGeometry x="15.15" y="84.15" width="316.60576" height="35.97" as="geometry"/>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;align=left;" parent="WorkLogController" id="v4" vertex="1" value="− mechanicId : String [0..1]">
+          <mxGeometry x="15.15" y="84.15" width="452.60576" height="35.97" as="geometry"/>
         </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="WorkLogController" id="v5" vertex="1" value="− code : String">
-          <mxGeometry x="15.15" y="123.42" width="219.41045" height="35.97" as="geometry"/>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;align=left;" parent="WorkLogController" id="v5" vertex="1" value="− code : String [0..1]">
+          <mxGeometry x="15.15" y="123.42" width="355.41045" height="35.97" as="geometry"/>
         </mxCell>
         <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=33;fontStyle=0;" parent="WorkLogController" id="v6" vertex="1" value="− task : RepairTaskRecord [0..1]">
           <mxGeometry x="15.15" y="162.69" width="479.81719" height="35.97" as="geometry"/>

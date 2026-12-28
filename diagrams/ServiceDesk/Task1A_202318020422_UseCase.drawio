@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <mxfile host="app.diagrams.net" type="device">
   <diagram id="Task1A_202318020422_UseCase" name="AutoCare-ServiceDesk use cases">
-    <mxGraphModel grid="0" page="1" pageWidth="1350" pageHeight="1326" pageScale="1" math="0" shadow="0" background="#FFFFFF">
+    <mxGraphModel grid="0" page="1" pageWidth="1158" pageHeight="1326" pageScale="1" math="0" shadow="0" background="#FFFFFF">
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
@@ -148,19 +148,7 @@
         <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=28.2;fontStyle=0;" parent="1" id="v26" vertex="1" value="«include»">
           <mxGeometry x="623.03438" y="587.631" width="126.43125" height="30.738" as="geometry"/>
         </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;strokeWidth=2.85;fillColor=none;" parent="1" id="recipient" vertex="1">
-          <mxGeometry x="1218.24" y="778.5" width="59.52" height="93" as="geometry"/>
-        </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=30;fontStyle=1;" parent="recipient" id="v27" vertex="1" value="Vehicle">
-          <mxGeometry x="-25.6193" y="99.15" width="110.75859" height="32.7" as="geometry"/>
-        </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=30;fontStyle=1;" parent="recipient" id="v28" vertex="1" value="Owner">
-          <mxGeometry x="-19.76725" y="132.75" width="99.05449" height="32.7" as="geometry"/>
-        </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.46;startArrow=none;startFill=0;startSize=13.05;endArrow=none;endFill=0;endSize=13.05;exitX=0;exitY=0.37;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" parent="1" id="v29" edge="1" source="recipient" target="goal5">
-          <mxGeometry relative="1" as="geometry"/>
-        </mxCell>
-      </root>
+        </root>
     </mxGraphModel>
   </diagram>
 </mxfile>

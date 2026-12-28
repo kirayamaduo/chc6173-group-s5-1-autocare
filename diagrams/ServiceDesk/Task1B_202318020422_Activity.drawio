@@ -624,8 +624,8 @@
         <mxCell id="earlyShift" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.25;startArrow=none;endArrow=open;endFill=0;endSize=11.2;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" parent="1" edge="1" source="result" target="shiftError">
           <mxGeometry as="geometry" relative="1"/>
         </mxCell>
-        <mxCell id="earlyGuard" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=25.5;fontStyle=0;align=center;fillColor=#FFFFFF;" parent="1" vertex="1" value="[shift &lt; arrival]">
-          <mxGeometry as="geometry" x="857.2866" y="926.1025" width="163.4268" height="27.795"/>
+        <mxCell id="earlyGuard" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=25.5;fontStyle=0;align=center;fillColor=#FFFFFF;" parent="1" vertex="1" value="[invalid shift]">
+          <mxGeometry as="geometry" x="856.0" y="926.1025" width="166" height="27.795"/>
         </mxCell>
         <mxCell id="chooseValidShift" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.25;startArrow=none;endArrow=open;endFill=0;endSize=11.2;exitX=0;exitY=0.5;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" parent="1" edge="1" source="shiftError" target="chooseAgain">
           <mxGeometry as="geometry" relative="1"/>

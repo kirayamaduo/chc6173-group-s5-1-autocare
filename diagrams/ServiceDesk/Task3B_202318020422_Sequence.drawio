@@ -563,7 +563,7 @@
         <mxCell id="label59" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=34.5;fontStyle=0;align=center;fillColor=#FFFFFF;" parent="1" vertex="1" value="matches or reason">
           <mxGeometry as="geometry" x="174.63631" y="1600.4975" width="289.72738" height="37.605"/>
         </mxCell>
-        <mxCell id="label60" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=30.4;fontStyle=0;align=left;fillColor=#FFFFFF;" parent="1" vertex="1" value="Return NO_JOB for an absent or assigned ticket and INVALID_SHIFT for a closed or early shift.">
+        <mxCell id="label60" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=30.4;fontStyle=0;align=left;fillColor=#FFFFFF;" parent="1" vertex="1" value="NO_JOB for an absent or assigned ticket. INVALID_SHIFT for an early, closed or off-day shift.">
           <mxGeometry as="geometry" x="563" y="1606.432" width="1292.10262" height="33.136"/>
         </mxCell>
         <mxCell id="label62" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=31.5;fontStyle=0;align=left;fillColor=#FFFFFF;" parent="1" vertex="1" value="[cancel draft]">

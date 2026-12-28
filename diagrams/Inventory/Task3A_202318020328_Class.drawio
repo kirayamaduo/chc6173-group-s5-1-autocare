@@ -23,8 +23,8 @@
             <mxPoint x="924" y="320.91" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.5;fontStyle=0;" parent="RequisitionProcessor" id="v4" vertex="1" value="− code : String">
-          <mxGeometry x="15.15" y="84.075" width="209.69634" height="34.335" as="geometry"/>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.5;fontStyle=0;align=left;" parent="RequisitionProcessor" id="v4" vertex="1" value="− code : String [0..1]">
+          <mxGeometry x="15.15" y="84.075" width="345.69634" height="34.335" as="geometry"/>
         </mxCell>
         <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.5;fontStyle=0;" parent="RequisitionProcessor" id="v5" vertex="1" value="− requests : List&lt;PartsRequestOrder&gt;">
           <mxGeometry x="15.15" y="121.56" width="537.09331" height="34.335" as="geometry"/>

@@ -23,8 +23,8 @@
             <mxPoint x="936" y="317.697" as="targetPoint"/>
           </mxGeometry>
         </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.05;fontStyle=0;" parent="TaskAssignmentController" id="v4" vertex="1" value="− code : String">
-          <mxGeometry x="15.15" y="84.0525" width="206.7821" height="33.8445" as="geometry"/>
+        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.05;fontStyle=0;align=left;" parent="TaskAssignmentController" id="v4" vertex="1" value="− code : String [0..1]">
+          <mxGeometry x="15.15" y="84.0525" width="342.7821" height="33.8445" as="geometry"/>
         </mxCell>
         <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=31.05;fontStyle=0;" parent="TaskAssignmentController" id="v5" vertex="1" value="− slots : List&lt;Slot&gt;">
           <mxGeometry x="15.15" y="121.002" width="260.27058" height="33.8445" as="geometry"/>

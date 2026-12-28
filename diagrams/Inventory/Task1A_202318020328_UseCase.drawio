@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <mxfile host="app.diagrams.net" type="device">
   <diagram id="Task1A_202318020328_UseCase" name="AutoCare-Inventory use cases">
-    <mxGraphModel grid="0" page="1" pageWidth="1350" pageHeight="1326" pageScale="1" math="0" shadow="0" background="#FFFFFF">
+    <mxGraphModel grid="0" page="1" pageWidth="1158" pageHeight="1326" pageScale="1" math="0" shadow="0" background="#FFFFFF">
       <root>
         <mxCell id="0"/>
         <mxCell id="1" parent="0"/>
@@ -159,23 +159,11 @@
         <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=28.2;fontStyle=0;" parent="1" id="v44" vertex="1" value="«include»">
           <mxGeometry x="612.78437" y="750.631" width="126.43125" height="30.738" as="geometry"/>
         </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=umlActor;strokeWidth=2.85;fillColor=none;" parent="1" id="workshop" vertex="1">
-          <mxGeometry x="1219.2" y="336.0" width="57.6" height="90" as="geometry"/>
-        </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=28.5;fontStyle=1;" parent="workshop" id="v47" vertex="1" value="Workshop">
-          <mxGeometry x="-43.71357" y="95.8425" width="145.02715" height="31.065" as="geometry"/>
-        </mxCell>
-        <mxCell style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;shape=text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;resizable=1;fontSize=28.5;fontStyle=1;" parent="workshop" id="v48" vertex="1" value="client">
-          <mxGeometry x="-11.26838" y="127.7625" width="80.13677" height="31.065" as="geometry"/>
-        </mxCell>
         <mxCell id="placeText0" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=31.5;fontStyle=0;align=center;fillColor=none;" parent="place" vertex="1" value="Order Parts">
           <mxGeometry as="geometry" x="93.60203" y="25.1925" width="166.79594" height="34.335"/>
         </mxCell>
         <mxCell id="placeText1" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=none;shadow=0;shape=text;verticalAlign=middle;whiteSpace=nowrap;overflow=visible;spacing=0;spacingTop=0;spacingBottom=0;fontSize=31.5;fontStyle=0;align=center;fillColor=none;" parent="place" vertex="1" value="from Suppliers">
           <mxGeometry as="geometry" x="73.45926" y="60.4725" width="207.08148" height="34.335"/>
-        </mxCell>
-        <mxCell id="collaborate" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.4;startArrow=none;endArrow=none;endFill=0;endSize=11.2;exitX=0;exitY=0.333333;exitPerimeter=0;entryX=1;entryY=0.5;entryPerimeter=0;" parent="1" edge="1" source="workshop" target="process">
-          <mxGeometry as="geometry" relative="1"/>
         </mxCell>
         <mxCell id="extendreject" style="html=0;fontFamily=Arial;fontColor=#000000;strokeColor=#000000;shadow=0;edgeStyle=none;rounded=0;orthogonalLoop=0;jettySize=0;strokeWidth=2.4;startArrow=none;endArrow=open;endFill=0;endSize=14.5;dashed=1;dashPattern=4 3;exitX=0.18679383518802722;exitY=0.8897459407406001;exitPerimeter=0;entryX=0.8245039956252709;entryY=0.11960920512815482;entryPerimeter=0;" parent="1" edge="1" source="reject" target="process">
           <mxGeometry as="geometry" relative="1"/>

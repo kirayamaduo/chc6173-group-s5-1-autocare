@@ -4,7 +4,7 @@
 
 AutoCare connects vehicle owners, service advisors, mechanics and parts suppliers. The [team report](submission/TeamPart_S5-1.pdf) follows a booking from the initial appointment to payment. The [system architecture diagram](diagrams/Architecture/Task2B_Whole_System_Architecture.pdf) shows how the four applications share cloud services and exchange data.
 
-[Coursework archive](CHC6173_CW_S5-1.zip) · [Cover sheet](submission/Cover_S5-1.pdf) · [All six PDFs](submission/)
+[v12 project archive](CHC6173_CW_S5-1.zip) · [Cover sheet](submission/Cover_S5-1.pdf) · [All six PDFs](submission/)
 
 ## Individual reports
 
@@ -19,9 +19,9 @@ Each report pairs the activity diagram in Task 1(b) with the system test plan in
 
 ## Working files
 
-The [diagram folders](diagrams/) contain 21 individual PDF figures. Matching diagrams.net files are available alongside 18 of them. The Owner activity, component and sequence diagrams are PDF only.
+The [diagram folders](diagrams/) contain 21 UML diagrams and 11 annotated activity diagrams for Task 4(b). Each figure has a PDF and an editable diagrams.net file. The route labels in the annotated diagrams correspond to the test cases in the individual reports.
 
-The [Word documents](reports/) cover the group cover sheet, the team report and the ServiceDesk, Workshop and Inventory reports. Use the [Owner PDF](submission/Member_S5-1_202318020418.pdf) for the Owner report.
+The [Word documents](reports/) include the cover sheet, the team report and all four individual reports. The v12 project archive contains the same six PDFs as the [submission folder](submission/), plus the 32 editable diagram files under `diagrams/src/`.
 
 ## Meetings
 
